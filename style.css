@@ -1,0 +1,118 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Верхний колонтитул */
+
+header {
+    background-color: #2c3e50;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Активная ссылка */
+
+nav a.active {
+    background-color: #3498db;
+}
+
+nav a:hover {
+    background-color: #34495e;
+}
+
+/* Кнопка смены темы */
+
+#theme-toggle {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Основное содержимое */
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Разделы */
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовки */
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    color: #3498db;
+}
+
+/* Фото */
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+/* Тёмная тема */
+
+.dark-theme {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+.dark-theme section {
+    background-color: #1e1e1e;
+}
+
+.dark-theme header {
+    background-color: #000;
+}
+
+.dark-theme h1,
+.dark-theme h2 {
+    color: #4da6ff;
+}
+
+.dark-theme nav a {
+    color: white;
+}
+
+.dark-theme nav a.active {
+    background-color: #4da6ff;
+}
